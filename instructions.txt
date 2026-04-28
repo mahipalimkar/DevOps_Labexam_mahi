@@ -1,1 +1,5 @@
 Instructions for developers!
+
+Adding some more data to this file:
+Plan Thoroughly: Define project goals, target audience, and value before writing code.
+Write Clean Code: Follow style guides and make code readable.
